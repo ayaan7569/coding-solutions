@@ -3,20 +3,22 @@
 
 int main()
 {
-    int n, i;
-    scanf("%d", &n);
+    char s[1000];
 
-    int arr[n];
+    scanf("%[^\n]", s);
 
-    for(i = 0; i < n; i++)
+    int i = 0;
+
+    while(s[i] != '\0')
     {
-        scanf("%d", &arr[i]);
-    }
+        if(s[i] == ' ')
+            printf("\n");
+        else
+            printf("%c", s[i]);
 
-    for(i = n - 1; i >= 0; i--)
-    {
-        printf("%d ", arr[i]);
+        i++;
     }
 
     return 0;
 }
+
