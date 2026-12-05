@@ -1,27 +1,22 @@
 
-
 #include <stdio.h>
-#include <stdlib.h>
-
-void update(int *a, int *b)
-{
-    int x = *a;
-    int y = *b;
-
-    *a = x + y;
-    *b = abs(x - y);
-}
 
 int main()
 {
-    int a, b;
+    int n, i;
+    scanf("%d", &n);
 
-    scanf("%d", &a);
-    scanf("%d", &b);
+    int arr[n];
 
-    update(&a, &b);
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
 
-    printf("%d\n%d\n", a, b);
+    for(i = n - 1; i >= 0; i--)
+    {
+        printf("%d ", arr[i]);
+    }
 
     return 0;
 }
