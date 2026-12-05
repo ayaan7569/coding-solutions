@@ -1,4 +1,4 @@
-# "Hello World!" in C
+# Playing With Characters
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -49,7 +49,7 @@ The third line prints the sentence, $sen$.
 **Language:** C  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T10:12:51.072Z  
+**Submitted:** 2026-12-05T10:14:21.194Z  
 
 ```c
 
@@ -57,12 +57,17 @@ The third line prints the sentence, $sen$.
 
 int main()
 {
+    char ch;
     char s[100];
+    char sen[100];
 
-    scanf("%[^\n]", s);
+    scanf("%c", &ch);
+    scanf("%s", s);
+    scanf(" %[^\n]", sen);
 
-    printf("Hello, World!\n");
+    printf("%c\n", ch);
     printf("%s\n", s);
+    printf("%s\n", sen);
 
     return 0;
 }
