@@ -1,4 +1,4 @@
-# Printing Tokens
+# Digit Frequency
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -25,7 +25,7 @@ Print ten space-separated integers in a single line denoting the frequency of ea
 **Language:** C  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T10:31:41.577Z  
+**Submitted:** 2026-12-05T10:33:31.372Z  
 
 ```c
 
@@ -33,25 +33,26 @@ Print ten space-separated integers in a single line denoting the frequency of ea
 
 int main()
 {
-    char s[1000];
+    char num[1000];
+    int count[10] = {0};
 
-    scanf("%[^\n]", s);
+    scanf("%s", num);
 
-    int i = 0;
-
-    while(s[i] != '\0')
+    for(int i = 0; num[i] != '\0'; i++)
     {
-        if(s[i] == ' ')
-            printf("\n");
-        else
-            printf("%c", s[i]);
+        if(num[i] >= '0' && num[i] <= '9')
+        {
+            count[num[i] - '0']++;
+        }
+    }
 
-        i++;
+    for(int i = 0; i < 10; i++)
+    {
+        printf("%d ", count[i]);
     }
 
     return 0;
 }
-
 
 ```
 
