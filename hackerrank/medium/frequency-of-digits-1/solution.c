@@ -3,22 +3,23 @@
 
 int main()
 {
-    char s[1000];
+    char num[1000];
+    int count[10] = {0};
 
-    scanf("%[^\n]", s);
+    scanf("%s", num);
 
-    int i = 0;
-
-    while(s[i] != '\0')
+    for(int i = 0; num[i] != '\0'; i++)
     {
-        if(s[i] == ' ')
-            printf("\n");
-        else
-            printf("%c", s[i]);
+        if(num[i] >= '0' && num[i] <= '9')
+        {
+            count[num[i] - '0']++;
+        }
+    }
 
-        i++;
+    for(int i = 0; i < 10; i++)
+    {
+        printf("%d ", count[i]);
     }
 
     return 0;
 }
-
