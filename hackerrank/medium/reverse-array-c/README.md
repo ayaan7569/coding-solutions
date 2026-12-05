@@ -1,4 +1,4 @@
-# Pointers in C
+# Array Reversal
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -27,33 +27,28 @@ The output is handled by the code given in the editor, which would print the arr
 **Language:** C  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T10:25:44.161Z  
+**Submitted:** 2026-12-05T10:28:00.378Z  
 
 ```c
 
-
 #include <stdio.h>
-#include <stdlib.h>
-
-void update(int *a, int *b)
-{
-    int x = *a;
-    int y = *b;
-
-    *a = x + y;
-    *b = abs(x - y);
-}
 
 int main()
 {
-    int a, b;
+    int n, i;
+    scanf("%d", &n);
 
-    scanf("%d", &a);
-    scanf("%d", &b);
+    int arr[n];
 
-    update(&a, &b);
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
 
-    printf("%d\n%d\n", a, b);
+    for(i = n - 1; i >= 0; i--)
+    {
+        printf("%d ", arr[i]);
+    }
 
     return 0;
 }
