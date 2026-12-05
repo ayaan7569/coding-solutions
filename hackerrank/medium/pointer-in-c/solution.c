@@ -1,16 +1,27 @@
 
+
 #include <stdio.h>
+#include <stdlib.h>
+
+void update(int *a, int *b)
+{
+    int x = *a;
+    int y = *b;
+
+    *a = x + y;
+    *b = abs(x - y);
+}
 
 int main()
 {
     int a, b;
-    float x, y;
 
-    scanf("%d %d", &a, &b);
-    scanf("%f %f", &x, &y);
+    scanf("%d", &a);
+    scanf("%d", &b);
 
-    printf("%d %d\n", a + b, a - b);
-    printf("%.1f %.1f\n", x + y, x - y);
+    update(&a, &b);
+
+    printf("%d\n%d\n", a, b);
 
     return 0;
 }
